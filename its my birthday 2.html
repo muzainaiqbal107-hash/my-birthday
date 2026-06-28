@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="its my biethday2.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+         :root {
+            --bg1: #ffeef2;
+            --bg2: #fff7f9;
+            --pink: #f6b2d2;
+            --deep-pink: #ff8fb8;
+            --gold: #d9b06a;
+            --text: #5b3a3a;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            background: linear-gradient(180deg, var(--bg1), var(--bg2));
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: 1000px;
+            max-width: 100%;
+            background: linear-gradient(180deg, rgba(158, 197, 242, 0.305), rgba(226, 130, 253, 0.766));
+            border-radius: 18px;
+            padding: 40px 48px;
+            box-shadow: 0 8px 30px rgba(129, 215, 246, 0.673);
+            overflow: hidden;
+            border: 6px solid rgba(163, 180, 255, 0.401);
+        }
+
+        .corner {
+            position: absolute;
+            width: 210px;
+            height: 210px;
+            background: radial-gradient(circle at 30% 30%, #e2d7ff 0%, rgba(129, 215, 246, 0.673) 25%, transparent 40%), radial-gradient(circle at 70% 70%, #f1eeff 0%, transparent 45%);
+            border-radius: 50%;
+            opacity: 0.95;
+            pointer-events: none;
+        }
+
+        .corner.top-left {
+            left: -70px;
+            top: -70px;
+            transform: rotate(-15deg)
+        }
+
+        .corner.top-right {
+            right: -70px;
+            top: -70px;
+            transform: rotate(15deg)
+        }
+
+        .bottom-flower {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            right: 24px;
+            bottom: -40px;
+            background: radial-gradient(circle at 35% 35%, #e3d7ff 0%, #c9d5ff 30%, transparent 55%);
+            opacity: 0.9;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .bismillah {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            color: var(--text);
+            opacity: 0.9;
+        }
+
+        .invite-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin: 8px 0 6px 0;
+            color: #af2760;
+            letter-spacing: 0.4px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #7a3e57;
+            margin-bottom: 18px;
+        }
+
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: #fc0478;
+            margin: 20px 0 8px 0;
+            letter-spacing: 0.6px;
+        }
+
+        .arabic {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #2f1b1b;
+            margin-top: 6px;
+        }
+
+        .details {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 16px;
+            color: #6b4a4a;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            background: linear-gradient(180deg, rgb(252, 113, 242) rgb(252, 113, 242));
+            padding: 14px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(245, 136, 180, 0.12);
+            box-shadow: 0 6px 18px rgba(8, 7, 7, 0.395);
+            margin-top: 14px;
+        }
+
+        .footer-note {
+            margin-top: 22px;
+            text-align: center;
+            font-size: 14px;
+            color: #7b5b5b;
+        }
+
+        .lantern {
+            position: absolute;
+            width: 56px;
+            height: 300px;
+            opacity: 0.95;
+        }
+
+        .lantern.l1 {
+            left: 44px;
+            top: 12px;
+            transform: translateY(-6px)
+        }
+
+        .lantern.l2 {
+            left: 120px;
+            top: 6px;
+            transform: translateY(-4px)
+        }
+
+         .lantern.r1 {
+            right: 44px;
+            top: 12px
+        }
+
+         .lantern.r2 {
+            right: 120px;
+            top: 6px
+        }
+
+        @media (max-width:540px) {
+            .card {
+                padding: 22px;
+            }
+
+            .baby-name {
+                font-size: 28px
+            }
+
+            .invite-title {
+                font-size: 24px
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="corner top-left"></div>
+        <div class="corner top-right"></div>
+
+        <div class="lantern l1">
+            <svg viewBox="0 0 64 128" width="56" height="110" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="none">
+                    <rect x="22" y="6" width="20" height="6" rx="3" fill="#e8cf9b" />
+                    <ellipse cx="32" cy="28" rx="18" ry="16" fill="#f7e9d1" />
+                    <rect x="18" y="24" width="28" height="60" rx="14" fill="#f6e2bd" stroke="#d9b06a" />
+                    <circle cx="32" cy="94" r="8" fill="#d9b06a" />
+                </g>
+            </svg>
+        </div>
+
+
+        <div class="lantern l2">
+            <svg viewBox="0 0 64 128" width="56" height="110" xmlns="http://www.w3.org/2000/svg">
+                <g>
+                    <rect x="22" y="6" width="20" height="6" rx="3" fill="#e8cf9b" />
+                    <rect x="18" y="24" width="28" height="60" rx="14" fill="#fdeed7" stroke="#d9b06a" />
+                    <circle cx="32" cy="94" r="8" fill="#d9b06a" />
+                </g>
+            </svg>
+        </div>
+
+
+        <div class="lantern r1">
+            <svg viewBox="0 0 64 128" width="56" height="110" xmlns="http://www.w3.org/2000/svg">
+                <g>
+                    <rect x="22" y="6" width="20" height="6" rx="3" fill="#e8cf9b" />
+                    <rect x="18" y="24" width="28" height="60" rx="14" fill="#fdeee0" stroke="#d9b06a" />
+                    <circle cx="32" cy="94" r="8" fill="#d9b06a" />
+                </g>
+            </svg>
+        </div>
+
+
+        <div class="lantern r2">
+            <svg viewBox="0 0 64 128" width="56" height="110" xmlns="http://www.w3.org/2000/svg">
+                <g>
+                    <rect x="22" y="6" width="20" height="6" rx="3" fill="#e8cf9b" />
+                    <rect x="18" y="24" width="28" height="60" rx="14" fill="#f7e9d1" stroke="#d9b06a" />
+                    <circle cx="32" cy="94" r="8" fill="#d9b06a" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="header">
+            <div class="bismillah">"In the name of Allah, the Most Gracious, the Most Merciful"</div>
+            <div class="invite-title">It's My Birthday </div>
+        </div>
+
+         <div style="text-align:center;">
+            <div class="name"><i><u>Muzaina</u></i></div>
+        </div>
+
+        <div class="details">
+            <div class="row">
+                <div class="info-card">Friday | 1st November, 2025 | 12:00AM</div>
+                <div class="info-card">"only 7 days <br> and then a new chapter of my life will begin." ✨</div>
+            </div>
+            <br>
+            <br>
+            <h1> FINALLY</h1>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
